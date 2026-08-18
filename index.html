@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taraz Zaiton | Fine Dining Restaurant</title>
+  <meta name="description" content="Taraz Zaiton - cozy fine dining restaurant. View our menu, book a table and check out what our guests are saying." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <header id="mainNav" class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container py-2">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-text">Taraz<span class="text-warning">Zaiton</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <nav class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0 align-items-md-center gap-md-4">
+          <li class="nav-item"><a class="nav-link nav-btn" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-btn" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-btn" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link nav-btn" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-btn" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link nav-btn" href="#reservation">Reservation</a></li>
+          <li class="nav-item ms-md-2">
+            <button type="button" class="btn btn-warning btn-sm fw-semibold px-3" data-bs-toggle="modal" data-bs-target="#bookingModal">
+              Book a Table
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative text-center text-white px-4">
+      <p class="uppercase tracking-widest text-warning mb-2 fw-semibold" style="letter-spacing:3px;">Welcome to</p>
+      <h1 class="hero-title mb-3">Taraz Zaiton</h1>
+      <p class="max-w-xl mx-auto text-lg font-light mb-4 hero-sub">
+        Experience the finest dining in town with our expertly crafted menu, featuring fresh, locally-sourced ingredients prepared daily.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <button class="btn btn-warning btn-lg px-4 fw-semibold" data-bs-toggle="modal" data-bs-target="#bookingModal">
+          Reserve a Table
+        </button>
+        <a href="#menu" class="btn btn-outline-light btn-lg px-4">View Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-5 py-lg-5">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://media.istockphoto.com/id/1829241109/photo/enjoying-a-brunch-together.jpg?s=612x612&w=0&k=20&c=9awLLRMBLeiYsrXrkgzkoscVU_3RoVwl_HA-OT-srjQ=" alt="People enjoying brunch together" class="img-fluid rounded-4 shadow about-img">
+        </div>
+        <div class="col-lg-6">
+          <p class="section-tag">Our Story</p>
+          <h2 class="section-heading mb-3">A Passion for Great Food</h2>
+          <p class="text-gray-600 mb-3">
+            Since opening our doors in 2016, Taraz Zaiton has been dedicated to providing an exceptional dining experience. We believe in using the best ingredients to create memorable dishes for our guests.
+          </p>
+          <p class="text-gray-600 mb-4">
+            Our talented chefs prepare everything from scratch daily. Whether you are joining us for a casual lunch or a special dinner, we ensure every meal is cooked to perfection.
+          </p>
+          <div class="row text-center g-3">
+            <div class="col-4">
+              <h3 class="fw-bold mb-0 text-warning">8+</h3>
+              <small class="text-uppercase text-gray-500">Years Open</small>
+            </div>
+            <div class="col-4">
+              <h3 class="fw-bold mb-0 text-warning">40</h3>
+              <small class="text-uppercase text-gray-500">Menu Items</small>
+            </div>
+            <div class="col-4">
+              <h3 class="fw-bold mb-0 text-warning">12k+</h3>
+              <small class="text-uppercase text-gray-500">Happy Guests</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-5 bg-light">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <p class="section-tag">What We Serve</p>
+        <h2 class="section-heading">Our Menu</h2>
+      </div>
+
+      <ul class="nav nav-pills justify-content-center mb-5 gap-2" id="menuTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#starters" type="button">Starters</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="pill" data-bs-target="#mains" type="button">Mains</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="pill" data-bs-target="#desserts" type="button">Desserts</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" data-bs-toggle="pill" data-bs-target="#drinks" type="button">Drinks</button>
+        </li>
+      </ul>
+
+      <div class="tab-content">
+
+        <div class="tab-pane fade show active" id="starters" role="tabpanel">
+          <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://veganhuggs.com/wp-content/uploads/2020/10/Roasted-tomato-soup-square.jpg" class="card-img-top" alt="Roasted tomato soup">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Roasted Tomato Soup</h5>
+                    <span class="fw-bold text-warning">₹800</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Slow roasted vine tomatoes, basil oil, sourdough crumb.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl2dY2spI5v1g4HaywCkXK_q67glz-4Ic1F1RktDgekXl0hbyMZqv0agQ&s=10" class="card-img-top" alt="Burrata salad">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Burrata & Peach</h5>
+                    <span class="fw-bold text-warning">₹1200</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Creamy burrata, grilled peach, rocket, aged balsamic.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://www.willcookforsmiles.com/wp-content/uploads/2021/07/Calamari-5.jpg" class="card-img-top" alt="Crispy calamari">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Crispy Calamari</h5>
+                    <span class="fw-bold text-warning">₹1100</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Lightly fried squid, chilli, lemon, garlic aioli.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS68-UbQajqMHbBOpvAvfAjNMC5ahMgbmQh6TluesHki-qZasEI20_WpEOv&s=10" class="card-img-top" alt="Bruschetta">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Garden Bruschetta</h5>
+                    <span class="fw-bold text-warning">₹700</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Toasted ciabatta, heirloom tomato, basil, olive oil.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="mains" role="tabpanel">
+          <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/steak-dinner/400/280" class="card-img-top" alt="Grilled ribeye steak">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Wood-Fired Ribeye</h5>
+                    <span class="fw-bold text-warning">₹3200</span>
+                  </div>
+                  <p class="card-text small text-gray-500">12oz ribeye, charred greens, red wine jus, hand-cut fries.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/salmon-fillet/400/280" class="card-img-top" alt="Pan seared salmon">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Pan Seared Salmon</h5>
+                    <span class="fw-bold text-warning">₹2600</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Crispy skin salmon, buttered leeks, lemon beurre blanc.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/mushroom-risotto/400/280" class="card-img-top" alt="Wild mushroom risotto">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Wild Mushroom Risotto</h5>
+                    <span class="fw-bold text-warning">₹2100</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Arborio rice, forest mushrooms, truffle oil, parmesan.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/lamb-shank/400/280" class="card-img-top" alt="Braised lamb shank">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Braised Lamb Shank</h5>
+                    <span class="fw-bold text-warning">₹2900</span>
+                  </div>
+                  <p class="card-text small text-gray-500">8-hour braise, rosemary jus, creamy mash potato.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="desserts" role="tabpanel">
+          <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/chocolate-lava-cake/400/280" class="card-img-top" alt="Chocolate lava cake">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Molten Chocolate Cake</h5>
+                    <span class="fw-bold text-warning">₹900</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Warm chocolate cake, vanilla bean ice cream.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/creme-brulee/400/280" class="card-img-top" alt="Creme brulee">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Classic Crème Brûlée</h5>
+                    <span class="fw-bold text-warning">₹800</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Vanilla custard, caramelised sugar crust.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/tiramisu-slice/400/280" class="card-img-top" alt="Tiramisu">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Tiramisu</h5>
+                    <span class="fw-bold text-warning">₹800</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Espresso soaked sponge, mascarpone, cocoa dust.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/cheesecake-berry/400/280" class="card-img-top" alt="Berry cheesecake">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Berry Cheesecake</h5>
+                    <span class="fw-bold text-warning">₹900</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Baked cheesecake, mixed berry compote, shortbread base.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="drinks" role="tabpanel">
+          <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/red-wine-glass/400/280" class="card-img-top" alt="House red wine">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">House Red / Glass</h5>
+                    <span class="fw-bold text-warning">₹900</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Rotating regional selection, ask your server.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/craft-cocktail/400/280" class="card-img-top" alt="Signature cocktail">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Taraz Old Fashioned</h5>
+                    <span class="fw-bold text-warning">₹1300</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Bourbon, brown sugar, bitters, orange peel.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/craft-beer-pint/400/280" class="card-img-top" alt="Craft beer">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Local Craft Beer</h5>
+                    <span class="fw-bold text-warning">₹700</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Ask about what's on tap this week.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card menu-card h-100 border-0 shadow-sm">
+                <img src="https://picsum.photos/seed/fresh-lemonade/400/280" class="card-img-top" alt="Fresh lemonade">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <h5 class="card-title mb-1">Fresh Lemonade</h5>
+                    <span class="fw-bold text-warning">₹500</span>
+                  </div>
+                  <p class="card-text small text-gray-500">Squeezed to order, mint, soda water.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-5">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <p class="section-tag">Take a Look Inside</p>
+        <h2 class="section-heading">Gallery</h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+        <div class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUUJ_tb5dDGIYOe9C2LswORE0SnCoZfrZI9hZPhyaSAuFwNJdRrK32OH0&s=10" alt="Dining room"></div>
+        <div class="gallery-item"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/71/47/c2/seafood-buffet-at-mezz.jpg?w=900&h=500&s=1" alt="Plated dish"></div>
+        <div class="gallery-item"><img src="https://plus.unsplash.com/premium_photo-1679434184720-f729541052eb?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZmFtaWx5JTIwcmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D" alt="Bar area"></div>
+        <div class="gallery-item"><img src="https://media.istockphoto.com/id/1446478827/photo/a-chef-is-cooking-in-his-restaurants-kitchen.jpg?s=612x612&w=0&k=20&c=jwKJmGErrLe2XsTWNYEEyiNicudYVA4j8jvnTiJdp58=" alt="Chef cooking"></div>
+        <div class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaoRSRMwN_Fz0SXJ138pr2-vqOAX7jiOh5Th6P-2tjKYCWmKsnMrMK8Ggl&s=10" alt="Dessert table"></div>
+        <div class="gallery-item"><img src="https://static.vecteezy.com/system/resources/thumbnails/017/662/853/small/family-having-a-meal-together-in-authentic-ukrainian-restaurant-photo.jpg" alt="Outdoor seating"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="py-5 bg-light">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <p class="section-tag">Kind Words</p>
+        <h2 class="section-heading">What Our Guests Say</h2>
+      </div>
+
+      <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="review-card mx-auto text-center">
+              <p class="stars mb-3">★★★★★</p>
+              <p class="review-text">"Best ribeye I've had in this city, hands down. The staff remembered our
+                anniversary from the booking notes and brought out a free dessert. Small touches like that matter."</p>
+              <h6 class="fw-semibold mb-0 mt-3">Priya Nair</h6>
+              <small class="text-gray-500">Regular Guest</small>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="review-card mx-auto text-center">
+              <p class="stars mb-3">★★★★★</p>
+              <p class="review-text">"Booked a table for 8 through their online form, everything went smoothly and
+                the table was ready exactly on time. The mushroom risotto is worth the visit alone."</p>
+              <h6 class="fw-semibold mb-0 mt-3">Daniel Ortiz</h6>
+              <small class="text-gray-500">First Time Visitor</small>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="review-card mx-auto text-center">
+              <p class="stars mb-3">★★★★☆</p>
+              <p class="review-text">"Cozy little place, great atmosphere for a date night. Portion sizes are
+                generous and the cocktails are strong. Will be back for the tiramisu again soon."</p>
+              <h6 class="fw-semibold mb-0 mt-3">Emma Whitfield</h6>
+              <small class="text-gray-500">Local Guide</small>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+        <div class="carousel-indicators position-static mt-4">
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservation" class="py-5">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="section-tag">Book Ahead</p>
+          <h2 class="section-heading mb-3">Reserve Your Table</h2>
+          <p class="text-gray-600 mb-4">
+            Weekends fill up fast, especially around 7-9pm. If you're planning something for a group larger than
+            10, give us a call directly so we can set up the right table for you.
+          </p>
+
+          <form class="reservation-form" action="#">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="fullName" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="col-md-4">
+                <label for="date" class="form-label">Date</label>
+                <input type="date" class="form-control" id="date" required>
+              </div>
+              <div class="col-md-4">
+                <label for="time" class="form-label">Time</label>
+                <input type="time" class="form-control" id="time" required>
+              </div>
+              <div class="col-md-4">
+                <label for="guests" class="form-label">Guests</label>
+                <select class="form-select" id="guests">
+                  <option>1 person</option>
+                  <option selected>2 people</option>
+                  <option>3 people</option>
+                  <option>4 people</option>
+                  <option>5+ people</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="notes" class="form-label">Special Requests</label>
+                <textarea class="form-control" id="notes" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-warning fw-semibold px-4">Confirm Reservation</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-lg-6">
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/017/662/853/small/family-having-a-meal-together-in-authentic-ukrainian-restaurant-photo.jpg" alt="Table set for dinner" class="img-fluid rounded-4 shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer text-white pt-5">
+    <div class="container py-5">
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <h5 class="brand-text mb-3">Taraz<span class="text-warning">Zaiton</span></h5>
+          <p class="text-white-50 small">
+            12, MG Road, Indiranagar, Bangalore. A neighbourhood restaurant serving honest food since 2016.
+          </p>
+          <div class="d-flex gap-3 mt-3 fs-5">
+            <a href="#" class="text-white-50 social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white-50 social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white-50 social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-white-50 social-icon"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-2">
+          <h6 class="text-uppercase fw-semibold mb-3">Quick Links</h6>
+          <ul class="list-unstyled small footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="text-uppercase fw-semibold mb-3">Opening Hours</h6>
+          <ul class="list-unstyled small text-white-50">
+            <li class="d-flex justify-content-between mb-1"><span>Mon - Thu</span><span>5pm - 10pm</span></li>
+            <li class="d-flex justify-content-between mb-1"><span>Fri - Sat</span><span>5pm - 11:30pm</span></li>
+            <li class="d-flex justify-content-between"><span>Sunday</span><span>Closed</span></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="text-uppercase fw-semibold mb-3">Contact</h6>
+          <ul class="list-unstyled small text-white-50">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>12, MG Road, Bangalore</li>
+            <li class="mb-2"><i class="bi bi-telephone me-2"></i>+91 98765 43210</li>
+            <li><i class="bi bi-envelope me-2"></i>hello@tarazzaiton.in</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4">
+      <p class="text-center small text-white-50 mb-0 pb-4">&copy; 2026 Taraz Zaiton. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="btn btn-warning" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="bookingModalLabel">Quick Reservation</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form action="#">
+            <div class="mb-3">
+              <label for="modalName" class="form-label">Name</label>
+              <input type="text" class="form-control" id="modalName" placeholder="Your full name" required>
+            </div>
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <label for="modalDate" class="form-label">Date</label>
+                <input type="date" class="form-control" id="modalDate" required>
+              </div>
+              <div class="col-6">
+                <label for="modalTime" class="form-label">Time</label>
+                <input type="time" class="form-control" id="modalTime" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="modalGuests" class="form-label">Number of Guests</label>
+              <select class="form-select" id="modalGuests">
+                <option>2 people</option>
+                <option>3 people</option>
+                <option>4 people</option>
+                <option>6 people</option>
+                <option>8+ people</option>
+              </select>
+            </div>
+            <div class="mb-1">
+              <label for="modalPhone" class="form-label">Phone</label>
+              <input type="tel" class="form-control" id="modalPhone" placeholder="e.g. +91 98765 43210" required>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" form="modalResForm" class="btn btn-warning fw-semibold">Confirm Booking</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

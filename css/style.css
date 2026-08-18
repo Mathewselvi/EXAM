@@ -1,0 +1,273 @@
+/* -----------------------------------------
+   The Copper Spoon - main stylesheet
+   Bootstrap + Tailwind handle most of the
+   grid/utility work, this file is just for
+   the stuff that needed a custom touch
+------------------------------------------ */
+
+:root {
+  --clr-dark: #1c1410;
+  --clr-warm: #b9793f;
+  --clr-cream: #faf6f1;
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: #2b2420;
+}
+
+h1, h2, h3, h4, .brand-text {
+  font-family: var(--font-heading);
+}
+
+.section-tag {
+  color: var(--clr-warm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
+
+.section-heading {
+  font-weight: 700;
+  font-size: 2.1rem;
+}
+
+/* ---------- Navbar ---------- */
+#mainNav {
+  background: transparent;
+  padding: 14px 0;
+  transition: background-color 0.35s ease, padding 0.35s ease, box-shadow 0.35s ease;
+}
+
+#mainNav.scrolled {
+  background-color: var(--clr-dark);
+  padding: 8px 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.brand-text {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#mainNav .nav-link {
+  color: #fff;
+  font-weight: 500;
+}
+
+#mainNav .nav-btn {
+  padding: 8px 6px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: color 0.25s ease;
+}
+
+#mainNav .nav-btn:hover,
+#mainNav .nav-btn:focus {
+  color: var(--clr-warm);
+}
+
+#mainNav .nav-btn.active {
+  color: var(--clr-warm);
+}
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  background: url('https://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D') center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 14, 10, 0.75), rgba(20, 14, 10, 0.55));
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+  font-weight: 800;
+}
+
+.hero-sub {
+  color: #eae4dd;
+}
+
+.about-img {
+  transition: transform 0.4s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.02);
+}
+
+.menu-card {
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card img {
+  height: 190px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.menu-card:hover img {
+  transform: scale(1.06);
+}
+
+.nav-pills .nav-link {
+  color: var(--clr-dark);
+  font-weight: 500;
+  border-radius: 30px;
+  padding: 8px 22px;
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--clr-warm);
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  aspect-ratio: 1 / 1;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.12);
+}
+
+.review-card {
+  max-width: 640px;
+  padding: 10px 20px;
+}
+
+.stars {
+  color: var(--clr-warm);
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+}
+
+.review-text {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: #4b4238;
+  line-height: 1.7;
+}
+
+.reservation-form .form-control,
+.reservation-form .form-select {
+  border-radius: 8px;
+  padding: 10px 14px;
+  border: 1px solid #ddd6cd;
+}
+
+.reservation-form .form-control:focus,
+.reservation-form .form-select:focus {
+  border-color: var(--clr-warm);
+  box-shadow: 0 0 0 3px rgba(185, 121, 63, 0.18);
+}
+
+.btn-warning {
+  background-color: var(--clr-warm);
+  border-color: var(--clr-warm);
+  color: #fff;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-warning:hover {
+  background-color: #a3672f;
+  border-color: #a3672f;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.footer {
+  background-color: var(--clr-dark);
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #cfc7bd;
+  text-decoration: none;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--clr-warm);
+  padding-left: 4px;
+}
+
+.social-icon {
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+
+.social-icon:hover {
+  color: var(--clr-warm) !important;
+  transform: translateY(-3px);
+}
+
+#backToTop {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+#backToTop.show {
+  display: flex;
+}
+
+@media (max-width: 767px) {
+  #mainNav {
+    background-color: var(--clr-dark);
+  }
+
+  #mainNav .navbar-collapse {
+    background-color: var(--clr-dark);
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+
+  #mainNav .nav-btn {
+    padding: 10px 6px;
+  }
+}
+
+.navbar-collapse.collapse {
+  visibility: visible !important;
+}
